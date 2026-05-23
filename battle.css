@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.buts{
+    margin:30px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+
+}
+
+
+#but1{
+    padding: 5px 20px 5px 20px;
+    font-size: x-large;
+    font-family: italic;
+    font-weight: bold;
+    color: white;
+    background-color: #d66161;
+    border-radius: 10px;
+    border-width: 10px;
+    
+
+    
+    
+
+
+
+}
+
+#but2{
+    padding: 5px 20px 5px 20px;
+    font-size: x-large;
+    font-family: italic;
+    font-weight: bold;
+    color: white;
+    background-color: #7bd171;
+    border-radius: 10px;
+    border-width: 10px;
+
+    
+}
+
+#but3{
+    padding: 5px 20px 5px 20px;
+    font-size: x-large;
+    font-family: italic;
+    font-weight: bold;
+    color: white;
+    background-color: #5d85cb;
+    border-radius: 10px;
+    border-width: 10px;
+
+
+    
+}
